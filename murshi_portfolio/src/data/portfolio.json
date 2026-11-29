@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-26",
+  "updated": "2026-11-29",
   "profile": {
     "name": "Murshid VP",
     "headline": "AI & Forward Deployed Engineer — Python · Backend · UI · Applied LLMs",
@@ -272,6 +272,7 @@
           "OpenAI (GPT)",
           "Google Gemini",
           "Llama",
+          "LLM API Integration",
           "RAG (hybrid SQL + vector)",
           "pgvector",
           "Embeddings",
@@ -279,6 +280,8 @@
           "Semantic caching",
           "Langfuse",
           "Prompt engineering",
+          "AI-powered search",
+          "Chatbot development",
           "Multi-model orchestration"
         ]
       },

@@ -242,6 +242,25 @@
       "link": "https://github.com/murshidvpdev/falio-rfq-dashboard",
       "status": "In progress",
       "repo": "falio-rfq-dashboard"
+    },
+    {
+      "title": "StockPilot",
+      "desc": "Multi-agent research system for NSE/BSE equities. LangGraph agents call Claude through the Claude Agent SDK to screen stocks and produce BUY/SELL/HOLD/EXIT signals with entry window, targets, stop-loss and reasoning. Paper trading only, with a risk manager, an evaluator, and a learning agent that adjusts strategy settings within code-enforced bounds. Celery beat schedules the pipelines, and a React dashboard shows live updates over WebSocket.",
+      "stack": [
+        "Claude Agent SDK",
+        "LangGraph",
+        "MCP",
+        "FastAPI",
+        "Celery",
+        "Redis",
+        "PostgreSQL",
+        "TimescaleDB",
+        "React",
+        "Docker Compose"
+      ],
+      "link": "",
+      "status": "Working (paper trading only)",
+      "repo": "stock-funds-agents"
     }
   ],
   "building": [

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29",
+  "updated": "2026-12-08",
   "profile": {
     "name": "Murshid VP",
     "headline": "AI & Forward Deployed Engineer — Python · Backend · UI · Applied LLMs",
@@ -338,8 +338,11 @@
           "Pandas",
           "NumPy",
           "EDA",
+          "Data cleaning",
           "Streamlit",
-          "Matplotlib"
+          "Matplotlib",
+          "Seaborn",
+          "Dashboard development"
         ]
       },
       {

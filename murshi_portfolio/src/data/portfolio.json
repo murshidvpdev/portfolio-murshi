@@ -326,9 +326,11 @@
           "Django",
           "REST APIs",
           "Microservices",
+          "SQL",
           "Celery",
           "Redis",
-          "Multiprocessing"
+          "Multiprocessing & multithreading",
+          "Event-driven architecture"
         ]
       },
       {

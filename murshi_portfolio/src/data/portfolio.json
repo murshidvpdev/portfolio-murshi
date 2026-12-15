@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08",
+  "updated": "2026-12-15",
   "profile": {
     "name": "Murshid VP",
     "headline": "AI & Forward Deployed Engineer — Python · Backend · UI · Applied LLMs",
@@ -399,7 +399,10 @@
           "React",
           "Vite",
           "TypeScript",
-          "Tailwind CSS"
+          "Tailwind CSS",
+          "HTML",
+          "CSS",
+          "jQuery"
         ]
       }
     ]
